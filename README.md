@@ -282,18 +282,6 @@ graph TB
 
 </details>
 
-### 🎯 Lightning Fast Setup
-
-```bash
-# 🔥 Clone the repository
-git clone https://github.com/AAYUSH412/Real-Estate-Website.git
-cd Real-Estate-Website
-
-# ⚡ Install all dependencies and start development servers
-npm run setup && npm run dev
-```
-
-<div align="center">
 
 **🎉 That's it! Your development environment is ready!**
 
@@ -972,44 +960,6 @@ We love contributions! Please see our [Contributing Guidelines](./CONTRIBUTING.m
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 </div>
 
-## 📄 License & Author
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        
-### � License
-        
-This project is licensed under the **MIT License**
-        
-<a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="MIT License">
-</a>
-        
-*Feel free to use, modify, and distribute*
-
-</td>
-      <td align="center" width="50%">
-        
-### 👨‍💻 Author
-        
-**Aayush Vaghela**
-        
-<a href="https://github.com/AAYUSH412">
-  <img src="https://img.shields.io/badge/GitHub-AAYUSH412-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-        
-<a href="mailto:aayushvaghela12@gmail.com">
-  <img src="https://img.shields.io/badge/Email-aayushvaghela12@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-</td>
-    </tr>
-  </table>
-</div>
-
----
 
 ## 🙏 Acknowledgments
 
@@ -1053,11 +1003,7 @@ This project is licensed under the **MIT License**
 <!-- Call to Action -->
 <div align="center">
   
-### ⭐ **If you find BuildEstate helpful, please give it a star!** ⭐
 
-<a href="https://github.com/AAYUSH412/Real-Estate-Website">
-  <img src="https://img.shields.io/github/stars/AAYUSH412/Real-Estate-Website?style=for-the-badge&logo=github&color=FFD700" alt="GitHub Stars">
-</a>
 
 **Your support motivates us to keep building awesome features! 🚀**
 
